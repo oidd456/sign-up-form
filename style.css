@@ -1,0 +1,23 @@
+body {
+    background-image: url('assets/green.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+@font-face {
+    font-family: 'Norse';
+    src: url(assets/Norsefont/Norse.otf);
+}
+
+.logoholder {
+    font-family: 'Norse', sans-serif;
+    display: flex;
+    flex-direction: column;
+    width: fit-content;
+    align-items: center;
+}
+
+.logoholder > p {
+    color: white;
+}
